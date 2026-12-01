@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 06:30 UTC",
+ "updated": "2026-12-01 14:33 UTC",
  "scenes": [
   {
    "name": "写作",
@@ -16,8 +16,8 @@
       "type": "tranco",
       "rank": 110,
       "domain": "chatgpt.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -30,10 +30,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 394,
+      "rank": 395,
       "domain": "claude.ai",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -45,10 +45,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 703,
+      "rank": 701,
       "domain": "deepseek.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -60,10 +60,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 2521,
+      "rank": 2547,
       "domain": "doubao.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -76,10 +76,10 @@
      "avail": "cn",
      "signal": {
       "type": "tranco",
-      "rank": 6254,
+      "rank": 6239,
       "domain": "kimi.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -91,10 +91,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 9505,
+      "rank": 9557,
       "domain": "qianwen.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -106,10 +106,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 25238,
+      "rank": 25162,
       "domain": "chatglm.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -121,10 +121,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 103625,
+      "rank": 103435,
       "domain": "tiangong.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -194,10 +194,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 2249,
+      "rank": 2239,
       "domain": "cursor.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -210,10 +210,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 3569,
+      "rank": 3554,
       "domain": "lovable.dev",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -222,15 +222,15 @@
      "desc": "开源 VS Code 编程智能体",
      "pricing": "开源免费",
      "github": "cline/cline",
-     "stars": 71995,
+     "stars": 72027,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
       "rank": 10998,
       "domain": "cline.bot",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -243,10 +243,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 24680,
+      "rank": 24642,
       "domain": "bolt.new",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -259,10 +259,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 39818,
+      "rank": 39608,
       "domain": "v0.dev",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -274,10 +274,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 41041,
+      "rank": 40705,
       "domain": "trae.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -286,15 +286,15 @@
      "desc": "终端里的开源结对编程助手",
      "pricing": "开源免费",
      "github": "Aider-AI/aider",
-     "stars": 50319,
+     "stars": 50331,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 74867,
+      "rank": 74606,
       "domain": "aider.chat",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -306,10 +306,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 196844,
+      "rank": 197551,
       "domain": "codegeex.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -353,10 +353,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 877,
+      "rank": 875,
       "domain": "figma.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -369,10 +369,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 4630,
+      "rank": 4623,
       "domain": "midjourney.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -381,15 +381,15 @@
      "desc": "节点式开源图像/视频生成工作流",
      "pricing": "开源免费",
      "github": "comfyanonymous/ComfyUI",
-     "stars": 149280,
+     "stars": 149472,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 17883,
+      "rank": 17843,
       "domain": "comfy.org",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -402,10 +402,10 @@
      "avail": "cn",
      "signal": {
       "type": "tranco",
-      "rank": 24367,
+      "rank": 24391,
       "domain": "canva.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -417,10 +417,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 33627,
+      "rank": 33795,
       "domain": "gaoding.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -432,10 +432,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 57729,
+      "rank": 57405,
       "domain": "liblib.art",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -447,10 +447,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 404233,
+      "rank": 402496,
       "domain": "x-design.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -459,12 +459,12 @@
      "desc": "本地运行的开源图像生成界面",
      "pricing": "开源免费",
      "github": "AUTOMATIC1111/stable-diffusion-webui",
-     "stars": 165429,
+     "stars": 165413,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "github_stars",
-      "stars": 165429,
+      "stars": 165413,
       "repo": "AUTOMATIC1111/stable-diffusion-webui",
       "source": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
      }
@@ -511,10 +511,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 5366,
+      "rank": 5363,
       "domain": "runwayml.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -527,10 +527,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 11387,
+      "rank": 11317,
       "domain": "heygen.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -543,10 +543,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 28138,
+      "rank": 28077,
       "domain": "pika.art",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -558,10 +558,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 83029,
+      "rank": 83024,
       "domain": "hailuoai.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -573,10 +573,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 86396,
+      "rank": 85980,
       "domain": "capcut.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -588,10 +588,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 334908,
+      "rank": 329469,
       "domain": "vidu.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -619,10 +619,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 3021,
+      "rank": 2994,
       "domain": "suno.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -635,10 +635,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 3112,
+      "rank": 3096,
       "domain": "elevenlabs.io",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -650,10 +650,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 56349,
+      "rank": 56305,
       "domain": "iflyrec.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -665,10 +665,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 258569,
+      "rank": 258282,
       "domain": "moyin.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -677,12 +677,12 @@
      "desc": "开源语音识别与转写模型",
      "pricing": "开源免费",
      "github": "openai/whisper",
-     "stars": 113776,
+     "stars": 113892,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "github_stars",
-      "stars": 113776,
+      "stars": 113892,
       "repo": "openai/whisper",
       "source": "https://github.com/openai/whisper"
      }
@@ -703,10 +703,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 12844,
+      "rank": 12673,
       "domain": "meshy.ai",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -715,15 +715,15 @@
      "desc": "开源游戏引擎，适合配合 AI 写代码",
      "pricing": "开源免费",
      "github": "godotengine/godot",
-     "stars": 121206,
+     "stars": 121266,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 15760,
+      "rank": 15673,
       "domain": "godotengine.org",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -736,10 +736,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 100830,
+      "rank": 100475,
       "domain": "scenario.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -752,10 +752,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 186458,
+      "rank": 185402,
       "domain": "rosebud.ai",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -782,10 +782,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 2946,
+      "rank": 2936,
       "domain": "zapier.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -794,15 +794,15 @@
      "desc": "开源工作流自动化，可接入 AI 节点",
      "pricing": "开源/付费",
      "github": "n8n-io/n8n",
-     "stars": 212518,
+     "stars": 212724,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 5294,
+      "rank": 5276,
       "domain": "n8n.io",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -811,15 +811,15 @@
      "desc": "构建 LLM 应用与智能体的开源框架",
      "pricing": "开源免费",
      "github": "langchain-ai/langchain",
-     "stars": 150167,
+     "stars": 150239,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 12140,
+      "rank": 12188,
       "domain": "langchain.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -832,10 +832,10 @@
      "avail": "cn",
      "signal": {
       "type": "tranco",
-      "rank": 35927,
+      "rank": 36204,
       "domain": "coze.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -844,15 +844,15 @@
      "desc": "开源 LLM 应用与智能体搭建平台",
      "pricing": "开源/付费",
      "github": "langgenius/dify",
-     "stars": 162131,
+     "stars": 162226,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 41745,
+      "rank": 41379,
       "domain": "dify.ai",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -861,13 +861,13 @@
      "desc": "开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）",
      "pricing": "开源免费（模型调用可能收费）",
      "github": "Orkas-AI/Orkas",
-     "stars": 8143,
+     "stars": 7824,
      "new": false,
      "added": "2026-10-22",
      "avail": "oss",
      "signal": {
       "type": "github_stars",
-      "stars": 8143,
+      "stars": 7824,
       "repo": "Orkas-AI/Orkas",
       "source": "https://github.com/Orkas-AI/Orkas"
      }
@@ -890,8 +890,8 @@
       "type": "tranco",
       "rank": 966,
       "domain": "perplexity.ai",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -904,10 +904,10 @@
      "avail": "cn",
      "signal": {
       "type": "tranco",
-      "rank": 2050,
+      "rank": 2052,
       "domain": "feishu.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -920,10 +920,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 3894,
+      "rank": 3888,
       "domain": "gamma.app",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -935,10 +935,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 4318,
+      "rank": 4360,
       "domain": "dingtalk.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -950,10 +950,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 67262,
+      "rank": 66980,
       "domain": "metaso.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -965,10 +965,10 @@
      "new": false,
      "signal": {
       "type": "tranco",
-      "rank": 162518,
+      "rank": 162135,
       "domain": "aippt.cn",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -1012,10 +1012,10 @@
      "avail": "intl",
      "signal": {
       "type": "tranco",
-      "rank": 12187,
+      "rank": 12240,
       "domain": "jasper.ai",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -1024,15 +1024,15 @@
      "desc": "开源全渠道客服平台，支持 AI",
      "pricing": "开源/付费",
      "github": "chatwoot/chatwoot",
-     "stars": 40811,
+     "stars": 40873,
      "new": false,
      "avail": "oss",
      "signal": {
       "type": "tranco",
-      "rank": 31174,
+      "rank": 31214,
       "domain": "chatwoot.com",
-      "source": "https://tranco-list.eu/list/648JX/1000000",
-      "date": "2026-11-29"
+      "source": "https://tranco-list.eu/list/N2V3W/1000000",
+      "date": "2026-11-30"
      }
     },
     {
@@ -1056,34 +1056,34 @@
    "metric": "Tranco #110",
    "signal": "tranco",
    "rank": 110,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Claude",
    "url": "https://claude.ai",
    "scene": "写作",
-   "metric": "Tranco #394",
+   "metric": "Tranco #395",
    "signal": "tranco",
-   "rank": 394,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 395,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "DeepSeek",
    "url": "https://www.deepseek.com",
    "scene": "写作",
-   "metric": "Tranco #703",
+   "metric": "Tranco #701",
    "signal": "tranco",
-   "rank": 703,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 701,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Figma",
    "url": "https://www.figma.com",
    "scene": "图像设计",
-   "metric": "Tranco #877",
+   "metric": "Tranco #875",
    "signal": "tranco",
-   "rank": 877,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 875,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Perplexity",
@@ -1092,133 +1092,133 @@
    "metric": "Tranco #966",
    "signal": "tranco",
    "rank": 966,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "飞书智能伙伴",
    "url": "https://www.feishu.cn",
    "scene": "办公效率",
-   "metric": "Tranco #2,050",
+   "metric": "Tranco #2,052",
    "signal": "tranco",
-   "rank": 2050,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 2052,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Cursor",
    "url": "https://cursor.com",
    "scene": "编程/Vibe coding",
-   "metric": "Tranco #2,249",
+   "metric": "Tranco #2,239",
    "signal": "tranco",
-   "rank": 2249,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 2239,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "豆包",
    "url": "https://www.doubao.com",
    "scene": "写作",
-   "metric": "Tranco #2,521",
+   "metric": "Tranco #2,547",
    "signal": "tranco",
-   "rank": 2521,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 2547,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Zapier",
    "url": "https://zapier.com",
    "scene": "智能体/自动化",
-   "metric": "Tranco #2,946",
+   "metric": "Tranco #2,936",
    "signal": "tranco",
-   "rank": 2946,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 2936,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Suno",
    "url": "https://suno.com",
    "scene": "音频",
-   "metric": "Tranco #3,021",
+   "metric": "Tranco #2,994",
    "signal": "tranco",
-   "rank": 3021,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 2994,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "ElevenLabs",
    "url": "https://elevenlabs.io",
    "scene": "音频",
-   "metric": "Tranco #3,112",
+   "metric": "Tranco #3,096",
    "signal": "tranco",
-   "rank": 3112,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 3096,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Lovable",
    "url": "https://lovable.dev",
    "scene": "编程/Vibe coding",
-   "metric": "Tranco #3,569",
+   "metric": "Tranco #3,554",
    "signal": "tranco",
-   "rank": 3569,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 3554,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Gamma",
    "url": "https://gamma.app",
    "scene": "办公效率",
-   "metric": "Tranco #3,894",
+   "metric": "Tranco #3,888",
    "signal": "tranco",
-   "rank": 3894,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 3888,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "钉钉 AI",
    "url": "https://www.dingtalk.com",
    "scene": "办公效率",
-   "metric": "Tranco #4,318",
+   "metric": "Tranco #4,360",
    "signal": "tranco",
-   "rank": 4318,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 4360,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Midjourney",
    "url": "https://www.midjourney.com",
    "scene": "图像设计",
-   "metric": "Tranco #4,630",
+   "metric": "Tranco #4,623",
    "signal": "tranco",
-   "rank": 4630,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 4623,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "n8n",
    "url": "https://n8n.io",
    "scene": "智能体/自动化",
-   "metric": "Tranco #5,294",
+   "metric": "Tranco #5,276",
    "signal": "tranco",
-   "rank": 5294,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 5276,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Runway",
    "url": "https://runwayml.com",
    "scene": "视频",
-   "metric": "Tranco #5,366",
+   "metric": "Tranco #5,363",
    "signal": "tranco",
-   "rank": 5366,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 5363,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Kimi",
    "url": "https://www.kimi.com",
    "scene": "写作",
-   "metric": "Tranco #6,254",
+   "metric": "Tranco #6,239",
    "signal": "tranco",
-   "rank": 6254,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 6239,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "通义千问（千问）",
    "url": "https://www.qianwen.com",
    "scene": "写作",
-   "metric": "Tranco #9,505",
+   "metric": "Tranco #9,557",
    "signal": "tranco",
-   "rank": 9505,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "rank": 9557,
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   },
   {
    "name": "Cline",
@@ -1227,7 +1227,7 @@
    "metric": "Tranco #10,998",
    "signal": "tranco",
    "rank": 10998,
-   "source": "https://tranco-list.eu/list/648JX/1000000"
+   "source": "https://tranco-list.eu/list/N2V3W/1000000"
   }
  ],
  "daily": [
@@ -1236,7 +1236,7 @@
    "title": "thebodytheory01-commits/final-round-ai-desktop",
    "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
    "desc": "Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions",
-   "metric": "★ 211"
+   "metric": "★ 212"
   },
   {
    "source": "GitHub",
@@ -1247,33 +1247,49 @@
   },
   {
    "source": "Hacker News",
-   "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-   "url": "https://fleetlayer.ai/",
+   "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+   "url": "https://books.opendb.app/",
    "desc": "",
-   "metric": "▲ 35 分",
-   "hn": "https://news.ycombinator.com/item?id=50675831"
+   "metric": "▲ 20 分",
+   "hn": "https://news.ycombinator.com/item?id=50699148"
   },
   {
    "source": "Hacker News",
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "url": "https://tinysfo.com/",
+   "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+   "url": "https://localbakery.co",
    "desc": "",
-   "metric": "▲ 595 分",
-   "hn": "https://news.ycombinator.com/item?id=50681616"
+   "metric": "▲ 17 分",
+   "hn": "https://news.ycombinator.com/item?id=50701055"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Web app to practice piano from a MIDI file",
+   "url": "https://piano.alexitc.com",
+   "desc": "",
+   "metric": "▲ 44 分",
+   "hn": "https://news.ycombinator.com/item?id=50699112"
   },
   {
    "source": "Hacker News",
    "title": "Show HN: Flat fee inference limited by speed, not tokens",
    "url": "https://wideband.dev/app?promo=HACKERNEWS",
    "desc": "",
-   "metric": "▲ 27 分",
+   "metric": "▲ 29 分",
    "hn": "https://news.ycombinator.com/item?id=50690687"
+  },
+  {
+   "source": "Hacker News",
+   "title": "Show HN: Infino – BM25, vector and SQL search where the index is a Parquet file",
+   "url": "https://github.com/infino-ai/infino",
+   "desc": "",
+   "metric": "▲ 14 分",
+   "hn": "https://news.ycombinator.com/item?id=50699579"
   }
  ],
  "ranking": {
   "method": "tranco",
-  "list_id": "648JX",
-  "date": "2026-11-29"
+  "list_id": "N2V3W",
+  "date": "2026-11-30"
  },
  "pinned_digest": [
   {
