@@ -1,6 +1,6 @@
 # AI 工具导航 · 全部工具清单
 
-> 中文 AI 工具导航，按业务场景推荐 AI 工具。数据更新：2026-12-12 13:50 UTC。网站：https://nyxk7.github.io/ai-tools-nav/
+> 中文 AI 工具导航，按业务场景推荐 AI 工具。数据更新：2026-12-13 11:53 UTC。网站：https://nyxk7.github.io/ai-tools-nav/
 
 
 ## 写作
@@ -24,11 +24,11 @@
 
 - [Cursor](https://cursor.com)：AI 原生代码编辑器，对话式改代码（境外服务，国内可能无法直接使用，免费+付费）
 - [Lovable](https://lovable.dev)：描述需求即可生成可上线的 Web 应用（境外服务，国内可能无法直接使用，免费+付费）
-- [Cline](https://cline.bot)：开源 VS Code 编程智能体（开源，可本地部署，开源免费，GitHub ★ 72199）
+- [Cline](https://cline.bot)：开源 VS Code 编程智能体（开源，可本地部署，开源免费，GitHub ★ 72219）
 - [Bolt.new](https://bolt.new)：浏览器里一句话生成全栈应用（境外服务，国内可能无法直接使用，免费+付费）
 - [Trae](https://www.trae.cn)：字节跳动推出的 AI 编程 IDE（豆包 MarsCode 编程助手已并入 Trae 插件）（国内服务，免费）
 - [v0](https://v0.dev)：生成 React/Next.js 前端界面（境外服务，国内可能无法直接使用，免费+付费）
-- [Aider](https://aider.chat)：终端里的开源结对编程助手（开源，可本地部署，开源免费，GitHub ★ 50447）
+- [Aider](https://aider.chat)：终端里的开源结对编程助手（开源，可本地部署，开源免费，GitHub ★ 50456）
 - [CodeGeeX](https://codegeex.cn)：智谱 AI 推出的多语言代码生成与补全插件（国内服务，免费）
 - [通义灵码](https://lingma.aliyun.com)：阿里云推出的 IDE 编程插件，支持代码补全与对话式编程（国内服务，免费+付费）
 - [文心快码 Comate](https://comate.baidu.com)：百度推出的智能编程助手，支持主流 IDE（国内服务，免费+付费）
@@ -38,13 +38,13 @@
 
 - [Figma](https://www.figma.com)：协作式 UI 设计工具，含 AI 功能（境外服务，国内可能无法直接使用，免费+付费）
 - [Midjourney](https://www.midjourney.com)：AI 图像生成服务（境外服务，国内可能无法直接使用，付费）
-- [ComfyUI](https://www.comfy.org)：节点式开源图像/视频生成工作流（开源，可本地部署，开源免费，GitHub ★ 150994）
+- [ComfyUI](https://www.comfy.org)：节点式开源图像/视频生成工作流（开源，可本地部署，开源免费，GitHub ★ 151123）
 - [Canva 可画](https://www.canva.cn)：在线设计平台（中国版），内置 AI 生成与编辑（国内服务，免费+付费）
 - [稿定设计](https://www.gaoding.com)：在线平面设计平台，提供 AI 生成与编辑功能（国内服务，免费+付费）
 - [LiblibAI 哩布哩布](https://www.liblib.art)：AI 绘画模型分享与在线生图平台（国内服务，免费+付费）
 - [美图设计室](https://www.x-design.com)：美图推出的 AI 商业设计工具，支持抠图、海报与商品图（国内服务，免费+付费）
-- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：本地运行的开源图像生成界面（开源，可本地部署，开源免费，GitHub ★ 165427）
-- [ai-visual-prompt-cookbook](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook)：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation（开源，可本地部署，开源，GitHub ★ 161，新收录）
+- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：本地运行的开源图像生成界面（开源，可本地部署，开源免费，GitHub ★ 165438）
+- [ai-visual-prompt-cookbook](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook)：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation（开源，可本地部署，开源，GitHub ★ 161）
 - [即梦 AI](https://jimeng.jianying.com)：字节跳动旗下的 AI 图片与视频创作平台（国内服务，免费+付费）
 
 ## 视频
@@ -63,12 +63,12 @@
 - [ElevenLabs](https://elevenlabs.io)：语音合成与声音克隆服务（境外服务，国内可能无法直接使用，免费+付费）
 - [讯飞听见](https://www.iflyrec.com)：科大讯飞推出的录音转文字、会议记录与翻译服务（国内服务，免费+付费）
 - [魔音工坊](https://www.moyin.com)：AI 配音平台，适用于短视频与有声内容（国内服务，免费+付费）
-- [Whisper](https://github.com/openai/whisper)：开源语音识别与转写模型（开源，可本地部署，开源免费，GitHub ★ 114587）
+- [Whisper](https://github.com/openai/whisper)：开源语音识别与转写模型（开源，可本地部署，开源免费，GitHub ★ 114629）
 
 ## 游戏开发
 
 - [Meshy](https://www.meshy.ai)：文本/图片生成 3D 模型（境外服务，国内可能无法直接使用，免费+付费）
-- [Godot](https://godotengine.org)：开源游戏引擎，适合配合 AI 写代码（开源，可本地部署，开源免费，GitHub ★ 121993）
+- [Godot](https://godotengine.org)：开源游戏引擎，适合配合 AI 写代码（开源，可本地部署，开源免费，GitHub ★ 122050）
 - [Scenario](https://www.scenario.com)：风格一致的游戏美术素材生成（境外服务，国内可能无法直接使用，付费）
 - [Rosebud AI](https://rosebud.ai)：用自然语言生成可玩的网页游戏（境外服务，国内可能无法直接使用，免费+付费）
 - [腾讯混元 3D](https://3d.hunyuan.tencent.com)：腾讯推出的文本/图片生成 3D 模型工具（国内服务，免费+付费）
@@ -76,11 +76,11 @@
 ## 智能体/自动化
 
 - [Zapier](https://zapier.com)：连接数千应用的自动化平台（境外服务，国内可能无法直接使用，免费+付费）
-- [n8n](https://n8n.io)：开源工作流自动化，可接入 AI 节点（开源，可本地部署，开源/付费，GitHub ★ 213922）
-- [LangChain](https://www.langchain.com)：构建 LLM 应用与智能体的开源框架（开源，可本地部署，开源免费，GitHub ★ 150698）
+- [n8n](https://n8n.io)：开源工作流自动化，可接入 AI 节点（开源，可本地部署，开源/付费，GitHub ★ 214015）
+- [LangChain](https://www.langchain.com)：构建 LLM 应用与智能体的开源框架（开源，可本地部署，开源免费，GitHub ★ 150729）
 - [Coze 扣子](https://www.coze.cn)：零代码搭建 AI 智能体与机器人（国内服务，免费+付费）
-- [Dify](https://dify.ai)：开源 LLM 应用与智能体搭建平台（开源，可本地部署，开源/付费，GitHub ★ 162892）
-- [Orkas](https://orkas.ai)：开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）（开源，可本地部署，开源免费（模型调用可能收费），GitHub ★ 7427）
+- [Dify](https://dify.ai)：开源 LLM 应用与智能体搭建平台（开源，可本地部署，开源/付费，GitHub ★ 162956）
+- [Orkas](https://orkas.ai)：开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）（开源，可本地部署，开源免费（模型调用可能收费），GitHub ★ 7432）
 
 ## 办公效率
 
@@ -97,37 +97,40 @@
 ## 客服营销
 
 - [Jasper](https://www.jasper.ai)：营销文案与品牌内容生成（境外服务，国内可能无法直接使用，付费）
-- [Chatwoot](https://www.chatwoot.com)：开源全渠道客服平台，支持 AI（开源，可本地部署，开源/付费，GitHub ★ 41338）
+- [Chatwoot](https://www.chatwoot.com)：开源全渠道客服平台，支持 AI（开源，可本地部署，开源/付费，GitHub ★ 41370）
 - [Intercom Fin](https://www.intercom.com/fin)：AI 客服机器人自动回答客户问题（境外服务，国内可能无法直接使用，付费）
 
 ## 热门排行榜（依据 Tranco 网站流行度排名，其后为 GitHub Star 数）
 
 1. ChatGPT（写作）— Tranco #108
-2. Claude（写作）— Tranco #390
+2. Claude（写作）— Tranco #392
 3. DeepSeek（写作）— Tranco #702
-4. Figma（图像设计）— Tranco #863
-5. Perplexity（办公效率）— Tranco #942
-6. 飞书智能伙伴（办公效率）— Tranco #2,120
-7. Cursor（编程/Vibe coding）— Tranco #2,206
-8. 豆包（写作）— Tranco #2,537
-9. Suno（音频）— Tranco #2,863
-10. Zapier（智能体/自动化）— Tranco #2,886
-11. ElevenLabs（音频）— Tranco #3,028
-12. Lovable（编程/Vibe coding）— Tranco #3,163
-13. Gamma（办公效率）— Tranco #3,814
-14. Midjourney（图像设计）— Tranco #4,479
-15. n8n（智能体/自动化）— Tranco #5,005
-16. 钉钉 AI（办公效率）— Tranco #5,036
-17. Runway（视频）— Tranco #5,339
-18. Kimi（写作）— Tranco #6,072
-19. 通义千问（千问）（写作）— Tranco #10,140
-20. HeyGen（视频）— Tranco #10,600
+4. Figma（图像设计）— Tranco #864
+5. Perplexity（办公效率）— Tranco #938
+6. 飞书智能伙伴（办公效率）— Tranco #2,119
+7. Cursor（编程/Vibe coding）— Tranco #2,203
+8. 豆包（写作）— Tranco #2,541
+9. Suno（音频）— Tranco #2,864
+10. Zapier（智能体/自动化）— Tranco #2,880
+11. ElevenLabs（音频）— Tranco #3,030
+12. Lovable（编程/Vibe coding）— Tranco #3,145
+13. Gamma（办公效率）— Tranco #3,809
+14. Midjourney（图像设计）— Tranco #4,484
+15. n8n（智能体/自动化）— Tranco #5,009
+16. 钉钉 AI（办公效率）— Tranco #5,123
+17. Runway（视频）— Tranco #5,363
+18. Kimi（写作）— Tranco #6,062
+19. 通义千问（千问）（写作）— Tranco #10,186
+20. HeyGen（视频）— Tranco #10,530
 
-## 每日新品快报（2026-12-12）
+## 每日新品快报（2026-12-13）
 
-- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)（GitHub，★ 1015）Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-- [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)（GitHub，★ 152）WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.
-- [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)（Hacker News，▲ 81 分）
-- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)（Hacker News，▲ 78 分）
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)（GitHub，★ 1130）Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)（GitHub，★ 188）WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.
+- [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome)（Hacker News，▲ 106 分）
+- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)（Hacker News，▲ 96 分）
+- [Show HN: I left AI agents running for 15 days to build a video codec](https://cribbinsb.github.io/nanocodec/)（Hacker News，▲ 20 分）
+- [Show HN: No Slop UI](https://no-slop-ui.dev/)（Hacker News，▲ 176 分）
+- [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/)（Hacker News，▲ 39 分）
 - [Show HN: Local agent memory that learns from agent trajectories, in Rust](https://github.com/A79-ai/ampup-memory)（Hacker News，▲ 12 分）
-- [Show HN: I built a desktop app for creating and exporting color systems](https://colorschemer.com/app)（Hacker News，▲ 11 分）
+- [Show HN: Local Git hook for active code review (Help needed)](https://afonsopaiva.github.io/kanko/)（Hacker News，▲ 11 分）
