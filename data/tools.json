@@ -620,6 +620,13 @@
      "github": null,
      "new": false,
      "avail": "cn"
+    },
+    {
+     "name": "SpokesX",
+     "url": "https://www.spokesx.com",
+     "desc": "面向品牌与营销团队的多品牌空间 AI 发言人口播与短视频工作台（附 14 款免登录本地音视频计算工具）",
+     "pricing": "付费",
+     "avail": "intl"
     }
    ],
    "slug": "video"
