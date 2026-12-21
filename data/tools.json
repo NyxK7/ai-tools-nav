@@ -783,6 +783,13 @@
      "pricing": "免费+付费",
      "avail": "cn",
      "new": false
+    },
+    {
+     "name": "Seele AI",
+     "url": "https://www.seeles.ai/",
+     "desc": "用自然语言制作 2D 和 3D 游戏，在浏览器中试玩、调整玩法并发布",
+     "pricing": "免费+付费",
+     "avail": "intl"
     }
    ],
    "slug": "gamedev"
