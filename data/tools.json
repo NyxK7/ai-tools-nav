@@ -889,6 +889,14 @@
       "repo": "Orkas-AI/Orkas",
       "source": "https://github.com/Orkas-AI/Orkas"
      }
+    },
+    {
+     "name": "Health Vietnam",
+     "url": "https://healthvietnam.com/zh/ai-agent",
+     "desc": "15语种循证健康百科与41款临床计算器库，提供5个SKILL.md技能包与免鉴权Remote MCP服务（仅供科普参考）",
+     "pricing": "免费",
+     "avail": "intl",
+     "github": "healthvietnam/healthvietnam.com"
     }
    ],
    "slug": "agents"
