@@ -1,6 +1,6 @@
 # AI 工具导航 · 全部工具清单
 
-> 中文 AI 工具导航，按业务场景推荐 AI 工具。数据更新：2026-12-25 04:49 UTC。网站：https://nyxk7.github.io/ai-tools-nav/
+> 中文 AI 工具导航，按业务场景推荐 AI 工具。数据更新：2026-12-26 04:46 UTC。网站：https://nyxk7.github.io/ai-tools-nav/
 
 
 ## 写作
@@ -24,26 +24,27 @@
 
 - [Cursor](https://cursor.com)：AI 原生代码编辑器，对话式改代码（境外服务，国内可能无法直接使用，免费+付费）
 - [Lovable](https://lovable.dev)：描述需求即可生成可上线的 Web 应用（境外服务，国内可能无法直接使用，免费+付费）
-- [Cline](https://cline.bot)：开源 VS Code 编程智能体（开源，可本地部署，开源免费，GitHub ★ 72344）
+- [Cline](https://cline.bot)：开源 VS Code 编程智能体（开源，可本地部署，开源免费，GitHub ★ 72357）
 - [Bolt.new](https://bolt.new)：浏览器里一句话生成全栈应用（境外服务，国内可能无法直接使用，免费+付费）
 - [Trae](https://www.trae.cn)：字节跳动推出的 AI 编程 IDE（豆包 MarsCode 编程助手已并入 Trae 插件）（国内服务，免费）
 - [v0](https://v0.dev)：生成 React/Next.js 前端界面（境外服务，国内可能无法直接使用，免费+付费）
-- [Aider](https://aider.chat)：终端里的开源结对编程助手（开源，可本地部署，开源免费，GitHub ★ 50599）
+- [Aider](https://aider.chat)：终端里的开源结对编程助手（开源，可本地部署，开源免费，GitHub ★ 50609）
 - [CodeGeeX](https://codegeex.cn)：智谱 AI 推出的多语言代码生成与补全插件（国内服务，免费）
 - [通义灵码](https://lingma.aliyun.com)：阿里云推出的 IDE 编程插件，支持代码补全与对话式编程（国内服务，免费+付费）
 - [文心快码 Comate](https://comate.baidu.com)：百度推出的智能编程助手，支持主流 IDE（国内服务，免费+付费）
 - [GitHub Copilot](https://github.com/features/copilot)：IDE 内代码补全与编程助手（境外服务，国内可能无法直接使用，免费+付费）
+- [fanzhongli-pojia](https://github.com/yyexee/fanzhongli-pojia)：反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。（开源，可本地部署，开源，新收录）
 
 ## 图像设计
 
 - [Figma](https://www.figma.com)：协作式 UI 设计工具，含 AI 功能（境外服务，国内可能无法直接使用，免费+付费）
 - [Midjourney](https://www.midjourney.com)：AI 图像生成服务（境外服务，国内可能无法直接使用，付费）
-- [ComfyUI](https://www.comfy.org)：节点式开源图像/视频生成工作流（开源，可本地部署，开源免费，GitHub ★ 152911）
+- [ComfyUI](https://www.comfy.org)：节点式开源图像/视频生成工作流（开源，可本地部署，开源免费，GitHub ★ 153070）
 - [Canva 可画](https://www.canva.cn)：在线设计平台（中国版），内置 AI 生成与编辑（国内服务，免费+付费）
 - [稿定设计](https://www.gaoding.com)：在线平面设计平台，提供 AI 生成与编辑功能（国内服务，免费+付费）
 - [LiblibAI 哩布哩布](https://www.liblib.art)：AI 绘画模型分享与在线生图平台（国内服务，免费+付费）
 - [美图设计室](https://www.x-design.com)：美图推出的 AI 商业设计工具，支持抠图、海报与商品图（国内服务，免费+付费）
-- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：本地运行的开源图像生成界面（开源，可本地部署，开源免费，GitHub ★ 165498）
+- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：本地运行的开源图像生成界面（开源，可本地部署，开源免费，GitHub ★ 165521）
 - [ai-visual-prompt-cookbook](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook)：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation（开源，可本地部署，开源，GitHub ★ 162）
 - [即梦 AI](https://jimeng.jianying.com)：字节跳动旗下的 AI 图片与视频创作平台（国内服务，免费+付费）
 
@@ -55,7 +56,7 @@
 - [海螺 AI](https://hailuoai.com)：MiniMax 推出的 AI 视频生成平台（国内服务，免费+付费）
 - [剪映](https://www.capcut.cn)：字节跳动推出的视频剪辑工具，内置 AI 字幕、配音等功能（国内服务，免费+付费）
 - [Vidu](https://www.vidu.cn)：生数科技推出的文生视频/图生视频平台（国内服务，免费+付费）
-- [WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)：WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.（开源，可本地部署，开源，GitHub ★ 708，新收录）
+- [WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)：WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.（开源，可本地部署，开源，GitHub ★ 762，新收录）
 - [可灵 AI](https://klingai.kuaishou.com)：快手推出的文生视频/图生视频平台（国内服务，免费+付费）
 
 ## 音频
@@ -64,12 +65,12 @@
 - [ElevenLabs](https://elevenlabs.io)：语音合成与声音克隆服务（境外服务，国内可能无法直接使用，免费+付费）
 - [讯飞听见](https://www.iflyrec.com)：科大讯飞推出的录音转文字、会议记录与翻译服务（国内服务，免费+付费）
 - [魔音工坊](https://www.moyin.com)：AI 配音平台，适用于短视频与有声内容（国内服务，免费+付费）
-- [Whisper](https://github.com/openai/whisper)：开源语音识别与转写模型（开源，可本地部署，开源免费，GitHub ★ 115503）
+- [Whisper](https://github.com/openai/whisper)：开源语音识别与转写模型（开源，可本地部署，开源免费，GitHub ★ 115620）
 
 ## 游戏开发
 
 - [Meshy](https://www.meshy.ai)：文本/图片生成 3D 模型（境外服务，国内可能无法直接使用，免费+付费）
-- [Godot](https://godotengine.org)：开源游戏引擎，适合配合 AI 写代码（开源，可本地部署，开源免费，GitHub ★ 122755）
+- [Godot](https://godotengine.org)：开源游戏引擎，适合配合 AI 写代码（开源，可本地部署，开源免费，GitHub ★ 122829）
 - [Scenario](https://www.scenario.com)：风格一致的游戏美术素材生成（境外服务，国内可能无法直接使用，付费）
 - [Rosebud AI](https://rosebud.ai)：用自然语言生成可玩的网页游戏（境外服务，国内可能无法直接使用，免费+付费）
 - [腾讯混元 3D](https://3d.hunyuan.tencent.com)：腾讯推出的文本/图片生成 3D 模型工具（国内服务，免费+付费）
@@ -77,11 +78,11 @@
 ## 智能体/自动化
 
 - [Zapier](https://zapier.com)：连接数千应用的自动化平台（境外服务，国内可能无法直接使用，免费+付费）
-- [n8n](https://n8n.io)：开源工作流自动化，可接入 AI 节点（开源，可本地部署，开源/付费，GitHub ★ 215442）
-- [LangChain](https://www.langchain.com)：构建 LLM 应用与智能体的开源框架（开源，可本地部署，开源免费，GitHub ★ 151163）
-- [Dify](https://dify.ai)：开源 LLM 应用与智能体搭建平台（开源，可本地部署，开源/付费，GitHub ★ 163687）
+- [n8n](https://n8n.io)：开源工作流自动化，可接入 AI 节点（开源，可本地部署，开源/付费，GitHub ★ 215565）
+- [LangChain](https://www.langchain.com)：构建 LLM 应用与智能体的开源框架（开源，可本地部署，开源免费，GitHub ★ 151191）
+- [Dify](https://dify.ai)：开源 LLM 应用与智能体搭建平台（开源，可本地部署，开源/付费，GitHub ★ 163718）
 - [Coze 扣子](https://www.coze.cn)：零代码搭建 AI 智能体与机器人（国内服务，免费+付费）
-- [Orkas](https://orkas.ai)：开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）（开源，可本地部署，开源免费（模型调用可能收费），GitHub ★ 5445）
+- [Orkas](https://orkas.ai)：开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）（开源，可本地部署，开源免费（模型调用可能收费），GitHub ★ 5471）
 
 ## 办公效率
 
@@ -98,42 +99,40 @@
 ## 客服营销
 
 - [Jasper](https://www.jasper.ai)：营销文案与品牌内容生成（境外服务，国内可能无法直接使用，付费）
-- [Chatwoot](https://www.chatwoot.com)：开源全渠道客服平台，支持 AI（开源，可本地部署，开源/付费，GitHub ★ 41911）
+- [Chatwoot](https://www.chatwoot.com)：开源全渠道客服平台，支持 AI（开源，可本地部署，开源/付费，GitHub ★ 41936）
 - [Intercom Fin](https://www.intercom.com/fin)：AI 客服机器人自动回答客户问题（境外服务，国内可能无法直接使用，付费）
 
 ## 热门排行榜（依据 Tranco 网站流行度排名，其后为 GitHub Star 数）
 
 1. ChatGPT（写作）— Tranco #104
-2. Claude（写作）— Tranco #316
-3. DeepSeek（写作）— Tranco #702
-4. Figma（图像设计）— Tranco #852
+2. Claude（写作）— Tranco #311
+3. DeepSeek（写作）— Tranco #701
+4. Figma（图像设计）— Tranco #850
 5. Perplexity（办公效率）— Tranco #906
-6. 飞书智能伙伴（办公效率）— Tranco #2,009
-7. Cursor（编程/Vibe coding）— Tranco #2,129
-8. 豆包（写作）— Tranco #2,479
-9. Suno（音频）— Tranco #2,672
-10. Zapier（智能体/自动化）— Tranco #2,768
-11. ElevenLabs（音频）— Tranco #3,018
-12. Lovable（编程/Vibe coding）— Tranco #3,038
-13. Gamma（办公效率）— Tranco #3,871
-14. Midjourney（图像设计）— Tranco #4,506
-15. n8n（智能体/自动化）— Tranco #4,841
-16. Runway（视频）— Tranco #5,231
-17. 钉钉 AI（办公效率）— Tranco #5,368
-18. Kimi（写作）— Tranco #5,989
-19. HeyGen（视频）— Tranco #9,682
-20. 通义千问（千问）（写作）— Tranco #10,081
+6. 飞书智能伙伴（办公效率）— Tranco #2,015
+7. Cursor（编程/Vibe coding）— Tranco #2,135
+8. 豆包（写作）— Tranco #2,505
+9. Suno（音频）— Tranco #2,674
+10. Zapier（智能体/自动化）— Tranco #2,779
+11. ElevenLabs（音频）— Tranco #2,971
+12. Lovable（编程/Vibe coding）— Tranco #2,985
+13. Gamma（办公效率）— Tranco #3,860
+14. Midjourney（图像设计）— Tranco #4,502
+15. n8n（智能体/自动化）— Tranco #4,817
+16. Runway（视频）— Tranco #5,177
+17. 钉钉 AI（办公效率）— Tranco #5,354
+18. Kimi（写作）— Tranco #5,982
+19. HeyGen（视频）— Tranco #9,625
+20. 通义千问（千问）（写作）— Tranco #10,058
 
-## 每日新品快报（2026-12-25）
+## 每日新品快报（2026-12-26）
 
-- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)（GitHub，★ 551）deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
-- [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)（GitHub，★ 253）DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
-- [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia)（GitHub，★ 186）GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
-- [yyexee/fanzhongli-pojia](https://github.com/yyexee/fanzhongli-pojia)（GitHub，★ 122）反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
-- [khang99kl/antigravity-pojia](https://github.com/khang99kl/antigravity-pojia)（GitHub，★ 120）Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。
-- [binkljinokef/claude-pojia](https://github.com/binkljinokef/claude-pojia)（GitHub，★ 117）Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。
-- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)（Hacker News，▲ 487 分）
-- [Show HN: Jade – A local-first Markdown workspace for humans and AI agents](https://github.com/ianchitdas/Jade)（Hacker News，▲ 18 分）
-- [Show HN: Cubicles](https://karimmaassen.com/cubicles/)（Hacker News，▲ 53 分）
-- [Show HN: Elaris – A UX focused browser powered by Ladybird](https://www.elarisbrowser.com/)（Hacker News，▲ 30 分）
-- [Show HN: HN Wrapped 2026](https://hn-wrapped.kadoa.com)（Hacker News，▲ 17 分）
+- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia)（GitHub，★ 669）deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
+- [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia)（GitHub，★ 351）DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
+- [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia)（GitHub，★ 283）GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
+- [khang99kl/antigravity-pojia](https://github.com/khang99kl/antigravity-pojia)（GitHub，★ 219）Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。
+- [yyexee/fanzhongli-pojia](https://github.com/yyexee/fanzhongli-pojia)（GitHub，★ 218）反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
+- [binkljinokef/claude-pojia](https://github.com/binkljinokef/claude-pojia)（GitHub，★ 217）Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。
+- [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)（Hacker News，▲ 80 分）
+- [Show HN: Swift Native – iOS and Android apps in Swift with hot reload](https://github.com/cl3m/swift-native)（Hacker News，▲ 42 分）
+- [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)（Hacker News，▲ 18 分）
