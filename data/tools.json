@@ -1024,6 +1024,14 @@
      "github": null,
      "new": false,
      "avail": "intl"
+    },
+    {
+     "name": "数卡星球 Shuka Planet",
+     "url": "https://shukaplanet.com/",
+     "desc": "AI 订阅比价站：ChatGPT Plus、Claude、Gemini 等逐店报价，按直充/成品号/质保分型标注并披露更新时间，含 API 价格查询与成本计算器",
+     "pricing": "免费",
+     "avail": "cn",
+     "github": "xwdeshenghuo/ai-subscription-buying-guide"
     }
    ],
    "slug": "productivity"
