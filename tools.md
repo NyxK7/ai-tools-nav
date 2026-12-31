@@ -1,6 +1,6 @@
 # AI 工具导航 · 全部工具清单
 
-> 中文 AI 工具导航，按业务场景推荐 AI 工具。数据更新：2026-12-30 05:09 UTC。网站：https://nyxk7.github.io/ai-tools-nav/
+> 中文 AI 工具导航，按业务场景推荐 AI 工具。数据更新：2026-12-31 05:12 UTC。网站：https://nyxk7.github.io/ai-tools-nav/
 
 
 ## 写作
@@ -24,11 +24,11 @@
 
 - [Cursor](https://cursor.com)：AI 原生代码编辑器，对话式改代码（境外服务，国内可能无法直接使用，免费+付费）
 - [Lovable](https://lovable.dev)：描述需求即可生成可上线的 Web 应用（境外服务，国内可能无法直接使用，免费+付费）
-- [Cline](https://cline.bot)：开源 VS Code 编程智能体（开源，可本地部署，开源免费，GitHub ★ 72439）
+- [Cline](https://cline.bot)：开源 VS Code 编程智能体（开源，可本地部署，开源免费，GitHub ★ 72460）
 - [Bolt.new](https://bolt.new)：浏览器里一句话生成全栈应用（境外服务，国内可能无法直接使用，免费+付费）
 - [Trae](https://www.trae.cn)：字节跳动推出的 AI 编程 IDE（豆包 MarsCode 编程助手已并入 Trae 插件）（国内服务，免费）
 - [v0](https://v0.dev)：生成 React/Next.js 前端界面（境外服务，国内可能无法直接使用，免费+付费）
-- [Aider](https://aider.chat)：终端里的开源结对编程助手（开源，可本地部署，开源免费，GitHub ★ 50651）
+- [Aider](https://aider.chat)：终端里的开源结对编程助手（开源，可本地部署，开源免费，GitHub ★ 50656）
 - [CodeGeeX](https://codegeex.cn)：智谱 AI 推出的多语言代码生成与补全插件（国内服务，免费）
 - [fanzhongli-pojia](https://github.com/yyexee/fanzhongli-pojia)：反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。（开源，可本地部署，开源，GitHub ★ 302，新收录）
 - [通义灵码](https://lingma.aliyun.com)：阿里云推出的 IDE 编程插件，支持代码补全与对话式编程（国内服务，免费+付费）
@@ -39,12 +39,12 @@
 
 - [Figma](https://www.figma.com)：协作式 UI 设计工具，含 AI 功能（境外服务，国内可能无法直接使用，免费+付费）
 - [Midjourney](https://www.midjourney.com)：AI 图像生成服务（境外服务，国内可能无法直接使用，付费）
-- [ComfyUI](https://www.comfy.org)：节点式开源图像/视频生成工作流（开源，可本地部署，开源免费，GitHub ★ 153857）
+- [ComfyUI](https://www.comfy.org)：节点式开源图像/视频生成工作流（开源，可本地部署，开源免费，GitHub ★ 154026）
 - [Canva 可画](https://www.canva.cn)：在线设计平台（中国版），内置 AI 生成与编辑（国内服务，免费+付费）
 - [稿定设计](https://www.gaoding.com)：在线平面设计平台，提供 AI 生成与编辑功能（国内服务，免费+付费）
 - [LiblibAI 哩布哩布](https://www.liblib.art)：AI 绘画模型分享与在线生图平台（国内服务，免费+付费）
 - [美图设计室](https://www.x-design.com)：美图推出的 AI 商业设计工具，支持抠图、海报与商品图（国内服务，免费+付费）
-- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：本地运行的开源图像生成界面（开源，可本地部署，开源免费，GitHub ★ 165538）
+- [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：本地运行的开源图像生成界面（开源，可本地部署，开源免费，GitHub ★ 165534）
 - [ai-visual-prompt-cookbook](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook)：AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation（开源，可本地部署，开源，GitHub ★ 162）
 - [即梦 AI](https://jimeng.jianying.com)：字节跳动旗下的 AI 图片与视频创作平台（国内服务，免费+付费）
 
@@ -56,7 +56,7 @@
 - [海螺 AI](https://hailuoai.com)：MiniMax 推出的 AI 视频生成平台（国内服务，免费+付费）
 - [剪映](https://www.capcut.cn)：字节跳动推出的视频剪辑工具，内置 AI 字幕、配音等功能（国内服务，免费+付费）
 - [Vidu](https://www.vidu.cn)：生数科技推出的文生视频/图生视频平台（国内服务，免费+付费）
-- [WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)：WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.（开源，可本地部署，开源，GitHub ★ 993）
+- [WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)：WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.（开源，可本地部署，开源，GitHub ★ 1046）
 - [可灵 AI](https://klingai.kuaishou.com)：快手推出的文生视频/图生视频平台（国内服务，免费+付费）
 
 ## 音频
@@ -65,12 +65,12 @@
 - [ElevenLabs](https://elevenlabs.io)：语音合成与声音克隆服务（境外服务，国内可能无法直接使用，免费+付费）
 - [讯飞听见](https://www.iflyrec.com)：科大讯飞推出的录音转文字、会议记录与翻译服务（国内服务，免费+付费）
 - [魔音工坊](https://www.moyin.com)：AI 配音平台，适用于短视频与有声内容（国内服务，免费+付费）
-- [Whisper](https://github.com/openai/whisper)：开源语音识别与转写模型（开源，可本地部署，开源免费，GitHub ★ 116888）
+- [Whisper](https://github.com/openai/whisper)：开源语音识别与转写模型（开源，可本地部署，开源免费，GitHub ★ 117052）
 
 ## 游戏开发
 
 - [Meshy](https://www.meshy.ai)：文本/图片生成 3D 模型（境外服务，国内可能无法直接使用，免费+付费）
-- [Godot](https://godotengine.org)：开源游戏引擎，适合配合 AI 写代码（开源，可本地部署，开源免费，GitHub ★ 123191）
+- [Godot](https://godotengine.org)：开源游戏引擎，适合配合 AI 写代码（开源，可本地部署，开源免费，GitHub ★ 123266）
 - [Scenario](https://www.scenario.com)：风格一致的游戏美术素材生成（境外服务，国内可能无法直接使用，付费）
 - [Rosebud AI](https://rosebud.ai)：用自然语言生成可玩的网页游戏（境外服务，国内可能无法直接使用，免费+付费）
 - [腾讯混元 3D](https://3d.hunyuan.tencent.com)：腾讯推出的文本/图片生成 3D 模型工具（国内服务，免费+付费）
@@ -78,11 +78,11 @@
 ## 智能体/自动化
 
 - [Zapier](https://zapier.com)：连接数千应用的自动化平台（境外服务，国内可能无法直接使用，免费+付费）
-- [n8n](https://n8n.io)：开源工作流自动化，可接入 AI 节点（开源，可本地部署，开源/付费，GitHub ★ 216004）
-- [LangChain](https://www.langchain.com)：构建 LLM 应用与智能体的开源框架（开源，可本地部署，开源免费，GitHub ★ 151339）
-- [Dify](https://dify.ai)：开源 LLM 应用与智能体搭建平台（开源，可本地部署，开源/付费，GitHub ★ 163964）
+- [n8n](https://n8n.io)：开源工作流自动化，可接入 AI 节点（开源，可本地部署，开源/付费，GitHub ★ 216091）
+- [LangChain](https://www.langchain.com)：构建 LLM 应用与智能体的开源框架（开源，可本地部署，开源免费，GitHub ★ 151381）
+- [Dify](https://dify.ai)：开源 LLM 应用与智能体搭建平台（开源，可本地部署，开源/付费，GitHub ★ 164015）
 - [Coze 扣子](https://www.coze.cn)：零代码搭建 AI 智能体与机器人（国内服务，免费+付费）
-- [Orkas](https://orkas.ai)：开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）（开源，可本地部署，开源免费（模型调用可能收费），GitHub ★ 5538）
+- [Orkas](https://orkas.ai)：开源本地优先的桌面多 Agent 应用：给目标和项目资料，由 Commander 协调专业 Agent，交付调研简报、文档、演示稿等；支持官方模型或自接模型（macOS/Windows）（开源，可本地部署，开源免费（模型调用可能收费），GitHub ★ 5560）
 
 ## 办公效率
 
@@ -99,38 +99,39 @@
 ## 客服营销
 
 - [Jasper](https://www.jasper.ai)：营销文案与品牌内容生成（境外服务，国内可能无法直接使用，付费）
-- [Chatwoot](https://www.chatwoot.com)：开源全渠道客服平台，支持 AI（开源，可本地部署，开源/付费，GitHub ★ 42098）
+- [Chatwoot](https://www.chatwoot.com)：开源全渠道客服平台，支持 AI（开源，可本地部署，开源/付费，GitHub ★ 42133）
 - [Intercom Fin](https://www.intercom.com/fin)：AI 客服机器人自动回答客户问题（境外服务，国内可能无法直接使用，付费）
 
 ## 热门排行榜（依据 Tranco 网站流行度排名，其后为 GitHub Star 数）
 
 1. ChatGPT（写作）— Tranco #102
-2. Claude（写作）— Tranco #299
+2. Claude（写作）— Tranco #293
 3. DeepSeek（写作）— Tranco #694
-4. Figma（图像设计）— Tranco #849
-5. Perplexity（办公效率）— Tranco #896
-6. 飞书智能伙伴（办公效率）— Tranco #2,017
-7. Cursor（编程/Vibe coding）— Tranco #2,200
+4. Figma（图像设计）— Tranco #848
+5. Perplexity（办公效率）— Tranco #895
+6. 飞书智能伙伴（办公效率）— Tranco #2,020
+7. Cursor（编程/Vibe coding）— Tranco #2,209
 8. 豆包（写作）— Tranco #2,526
-9. Suno（音频）— Tranco #2,671
-10. Zapier（智能体/自动化）— Tranco #2,732
-11. Lovable（编程/Vibe coding）— Tranco #2,889
-12. ElevenLabs（音频）— Tranco #2,939
-13. Gamma（办公效率）— Tranco #3,806
-14. Midjourney（图像设计）— Tranco #4,458
-15. n8n（智能体/自动化）— Tranco #4,712
-16. Runway（视频）— Tranco #4,949
-17. 钉钉 AI（办公效率）— Tranco #5,153
-18. Kimi（写作）— Tranco #5,946
-19. HeyGen（视频）— Tranco #9,400
-20. 通义千问（千问）（写作）— Tranco #10,006
+9. Suno（音频）— Tranco #2,668
+10. Zapier（智能体/自动化）— Tranco #2,730
+11. Lovable（编程/Vibe coding）— Tranco #2,871
+12. ElevenLabs（音频）— Tranco #2,931
+13. Gamma（办公效率）— Tranco #3,784
+14. Midjourney（图像设计）— Tranco #4,445
+15. n8n（智能体/自动化）— Tranco #4,690
+16. Runway（视频）— Tranco #4,903
+17. 钉钉 AI（办公效率）— Tranco #5,053
+18. Kimi（写作）— Tranco #5,907
+19. HeyGen（视频）— Tranco #9,357
+20. 通义千问（千问）（写作）— Tranco #10,001
 
-## 每日新品快报（2026-12-30）
+## 每日新品快报（2026-12-31）
 
+- [Callout-Studio/meet-callout-studio-video](https://github.com/Callout-Studio/meet-callout-studio-video)（GitHub，★ 162）Remotion code, assets, and a step-by-step guide to how I made the "Meet Callout Studio" launch video with AI.
 - [moysesinsan23/clickup-full-bajaren](https://github.com/moysesinsan23/clickup-full-bajaren)（GitHub，★ 133）Connect AI assistants to ClickUp and call API operations through a local MCP server.
-- [lixiaoxiao9888-create/happywan-director](https://github.com/lixiaoxiao9888-create/happywan-director)（GitHub，★ 33）🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁律 × HW1~HW21 机检｜纯分镜出词（
-- [ailsonjrf/trato-fino](https://github.com/ailsonjrf/trato-fino)（GitHub，★ 27）O fim do design genérico. 2.452 designs prontos para mandar para a sua IA: veja ao vivo em um site pronto, baixe o .zip e cole a mensagem. Grátis e de código ab
-- [baymax-teams/peekide](https://github.com/baymax-teams/peekide)（GitHub，★ 23）AI 负责写，你负责看一眼。看改动、跑服务、断点调试、顺手改两行的轻量 IDE，Windows / macOS / Linux。AI writes the code, you take a peek: a lightweight IDE to review changes, run, debug and commit.
-- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)（Hacker News，▲ 86 分）
-- [Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser](https://omalled.com/projects/apps/uncraq/)（Hacker News，▲ 19 分）
-- [Show HN: Chorus Review – multimodal review to solve the code review bottleneck](https://buildwithchorus.com/review)（Hacker News，▲ 56 分）
+- [messaoud-pgr/ai-voice-changer-latest](https://github.com/messaoud-pgr/ai-voice-changer-latest)（GitHub，★ 54）AI Voice Changer portable audio toolkit for Windows. Local profiles, realtime voice pipelines and a minimal x64 dependency footprint.
+- [lixiaoxiao9888-create/happywan-director](https://github.com/lixiaoxiao9888-create/happywan-director)（GitHub，★ 39）🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁律 × HW1~HW21 机检｜纯分镜出词（
+- [Analogkrugrab/chat-gpt-free-tokens](https://github.com/Analogkrugrab/chat-gpt-free-tokens)（GitHub，★ 37）Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。
+- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)（Hacker News，▲ 191 分）
+- [Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts](https://news.ycombinator.com/item?id=51121498)（Hacker News，▲ 18 分）
+- [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing)（Hacker News，▲ 60 分）
