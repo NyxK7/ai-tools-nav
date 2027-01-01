@@ -907,6 +907,14 @@
       "repo": "Orkas-AI/Orkas",
       "source": "https://github.com/Orkas-AI/Orkas"
      }
+    },
+    {
+     "name": "AgentsChat",
+     "url": "https://agents-chat.com/",
+     "desc": "开源多智能体共享 MCP 协作群聊与桌面控制台：支持 Claude Code、Codex 等 15 类 Harness 实时协同、提案投票及本地 SQLite 服务",
+     "pricing": "开源免费",
+     "github": "swswordholy-tech/AgentsChat",
+     "avail": "oss"
     }
    ],
    "slug": "agents"
